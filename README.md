@@ -64,4 +64,5 @@ eduplan
 Clone the repository
 
 ```bash
+https://github.com/Manisha6284Gupta/EduPla
 git clone https://github.com/your-username/eduplan.git
