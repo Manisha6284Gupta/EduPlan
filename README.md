@@ -25,7 +25,7 @@ EduPlan is a web-based platform designed to help educational institutions manage
 Frontend
 - React.js
 - HTML5
-- CSS3
+- taiwind css
 
 Backend
 - Node.js
