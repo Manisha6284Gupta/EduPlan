@@ -3,6 +3,7 @@
 EduPlan is a web-based platform designed to help educational institutions manage academic planning and activities efficiently. The system provides dedicated dashboards for **administrators and teachers** to manage academic tasks, resources, and institutional data.
 
 ---
+![Uploading edu.png…]()
 
 ## 🚀 Features
 
